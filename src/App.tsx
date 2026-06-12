@@ -213,7 +213,6 @@ function App() {
               <Hydrangeas compact />
               <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} className="relative z-10 rounded-[2rem] border border-white/35 bg-[#F8EFE3]/88 px-7 py-12 shadow-[0_24px_65px_rgba(75,46,34,.18)] backdrop-blur-lg">
                 <p className="font-display text-4xl italic sm:text-5xl">Thank you for reading.</p>
-                <p className="mt-5 text-sm tracking-wide text-[#6B4C3A]">No pressure to reply now.</p>
                 <p className="mt-8 font-display text-2xl italic text-[#744454]">With love, David</p>
               </motion.div>
             </div>
